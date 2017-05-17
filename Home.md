@@ -13,3 +13,27 @@ $ rails s
 $ rails g controller homes index
 $ bin/webpack-dev-server
 ```
+
+## Rendering React Component
+
+- 通常
+```javascript
+ReactDOM.render(
+  <Hello name="React" />,
+  document.getElementById("root")
+);
+```
+
+- Rails 5.1 + React
+```javascript
+document.addEventListener('DOMContentLoaded', () => {
+  ReactDOM.render(
+    <Hello name="React" />,
+    document.body.appendChild(document.createElement('div')),
+  );
+});
+```
+
+```sh
+$ npm i -s react-router
+```
