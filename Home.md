@@ -34,6 +34,8 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 ```
 
+## Create Single Page Application
+
 ```sh
 $ npm i -s react-router
 ```
