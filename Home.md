@@ -37,5 +37,21 @@ document.addEventListener('DOMContentLoaded', () => {
 ## Create Single Page Application
 
 ```sh
-$ npm i -s react-router
+$ npm i -s react-router-dom
+```
+
+```javascript
+import { BrowserRouter, Switch, Route, Link } from 'react-router-dom';
+
+<BrowserRouter>
+  <section id="application">
+    <div id="container">
+      <Switch>
+        <Route exact path="/"        component={Home} />
+        <Route exact path="/mypage"  component={MyPage} />
+        <Route path="*"              component={NoMatch} />
+      </Switch>
+    </div>
+  </section>
+</BrowserRouter>
 ```
