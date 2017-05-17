@@ -41,17 +41,15 @@ $ npm i -s react-router-dom
 ```
 
 ```javascript
-import { BrowserRouter, Switch, Route, Link } from 'react-router-dom';
+import { BrowserRouter, Switch, Route } from 'react-router-dom';
 
 <BrowserRouter>
   <section id="application">
-    <div id="container">
-      <Switch>
-        <Route exact path="/"        component={Home} />
-        <Route exact path="/mypage"  component={MyPage} />
-        <Route path="*"              component={NoMatch} />
-      </Switch>
-    </div>
+    <Switch>
+      <Route exact path="/"        component={Home} />
+      <Route exact path="/mypage"  component={MyPage} />
+      <Route path="*"              component={NoMatch} />
+    </Switch>
   </section>
 </BrowserRouter>
 ```
