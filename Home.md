@@ -17,7 +17,7 @@ $ bin/webpack-dev-server
 ## Rendering React Component
 
 - 通常
-```javascript
+```jsx
 ReactDOM.render(
   <Hello name="React" />,
   document.getElementById("root")
@@ -25,7 +25,7 @@ ReactDOM.render(
 ```
 
 - Rails 5.1 + React
-```javascript
+```jsx
 document.addEventListener('DOMContentLoaded', () => {
   ReactDOM.render(
     <Hello name="React" />,
@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
 $ npm i -s react-router-dom
 ```
 
-```javascript
+```jsx
 import { BrowserRouter, Switch, Route } from 'react-router-dom';
 
 <BrowserRouter>
